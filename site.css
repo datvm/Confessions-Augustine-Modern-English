@@ -1,0 +1,174 @@
+:root {
+    --ink: #1c2438;
+    --ink-soft: #3d465c;
+    --gold: #c4a35a;
+    --cream: #f6f1e7;
+    --paper: #fffdf8;
+    --rule: #e4dccb;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.site-header {
+    background: linear-gradient(160deg, #151c2e 0%, #243152 100%);
+    color: #f7f1e4;
+    border-bottom: 4px solid var(--gold);
+}
+
+.site-header h1 {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.site-kicker {
+    color: var(--gold);
+    font-size: 0.8rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+}
+
+.site-header .lead {
+    color: #d7d3c6;
+    font-size: 1.05rem;
+}
+
+.btn-download {
+    border-color: var(--gold);
+    color: #f7f1e4;
+}
+
+.btn-download:hover,
+.btn-download:focus {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #151c2e;
+}
+
+.book-nav {
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    z-index: 1020;
+}
+
+.book-nav .form-select {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background-color: var(--paper);
+    border-color: var(--rule);
+    color: var(--ink);
+    max-width: 16rem;
+}
+
+.book-nav .form-label {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.column-heads {
+    top: 5.5rem;
+    z-index: 1010;
+    background: var(--cream);
+    border-bottom: 1px solid var(--rule);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+}
+
+.book-heading {
+    border-bottom: 1px solid var(--rule);
+}
+
+.passage {
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    scroll-margin-top: 6.5rem;
+}
+
+.passage:nth-of-type(even) {
+    background: #fbf7ef;
+}
+
+.passage:target {
+    box-shadow: inset 4px 0 0 var(--gold);
+    background: #f3ead2;
+}
+
+.passage-head {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.passage-num {
+    font-size: 0.85rem;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+}
+
+.passage-num:hover,
+.passage-num:focus {
+    color: var(--ink);
+    text-decoration: underline;
+}
+
+.share-link {
+    font-size: 0.75rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+    border: 0;
+    background: none;
+    padding: 0;
+    letter-spacing: 0.04em;
+}
+
+.share-link:hover,
+.share-link:focus {
+    color: var(--ink);
+    text-decoration: underline;
+}
+
+.share-link.copied {
+    color: var(--gold);
+}
+
+.passage p {
+    margin-bottom: 0;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+.passage-title {
+    font-style: italic;
+    color: var(--ink-soft);
+}
+
+.col-label {
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    font-family: system-ui, sans-serif;
+}
+
+@media (min-width: 768px) {
+    .passage .modern {
+        border-left: 1px solid var(--rule);
+    }
+}
+
+.book-pager,
+.site-footer {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.site-footer {
+    color: var(--ink-soft);
+    border-top: 1px solid var(--rule);
+}
